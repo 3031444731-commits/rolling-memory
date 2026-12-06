@@ -5,6 +5,12 @@ All notable user-facing changes to **Rolling Memory** are documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.0.22] - 2026-12-07
+
+### Fixed
+
+- `update --force` now performs the documented downgrade: the older release's CLI binary, console backend and web assets replace the installed ones through the usual checksum-verified, backup-first path. Previously a forced downgrade exited successfully while leaving every installed file byte-for-byte unchanged. Automatic updates and `update --check` still never touch an installation when the channel points at an older version. (Reported and suggested by @wzm-Epoch in #5; adopted in the source tree.)
+
 ## [0.0.21] - 2026-11-25
 
 ### Added

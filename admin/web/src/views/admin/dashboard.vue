@@ -22,7 +22,7 @@
                             <span class="live-dot"></span>
                             <span>
                                 {{ rmData.engine_online ? $t('dashboard.engineOnline') : $t('dashboard.engineOffline') }}
-                                · v{{ rmData.version || '0.0.21' }} · Core v{{ rmData.core_version || '1.0.1' }}
+                                · v{{ rmData.version || '0.0.22' }} · Core v{{ rmData.core_version || '1.0.1' }}
                             </span>
                             <el-tooltip
                                 v-if="updateChip"
